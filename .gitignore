@@ -1,0 +1,4 @@
+.env
+*.env
+.tts-cache/
+__pycache__/
